@@ -1,0 +1,95 @@
+{
+  "package_format": "docconv-package",
+  "package_version": "1.0",
+  "document_id": "doc_b218401f1f0dd10a",
+  "created_at": "2026-10-12T14:47:51+00:00",
+  "created_by": "DocConv 0.3.1",
+  "main_file": "document.json",
+  "issue_count": 1,
+  "files": [
+    {
+      "path": "assets/img_0001.png",
+      "role": "asset",
+      "media_type": "image/png",
+      "size_bytes": 425,
+      "sha256": "094272925be36cbb8a8eeac453220ecf9bcceb4d826b73b8a34d40b33cf20f59"
+    },
+    {
+      "path": "assets/img_0002.png",
+      "role": "asset",
+      "media_type": "image/png",
+      "size_bytes": 262629,
+      "sha256": "813faff39037d6daf4fc5520f9a5d433ba80620b32f24cc5444be61b66b25104"
+    },
+    {
+      "path": "assets/img_0003.png",
+      "role": "asset",
+      "media_type": "image/png",
+      "size_bytes": 201450,
+      "sha256": "ca21973663c2db638e7b8fd3963bfec9211c58cd86f29d0cb308b807f755dda2"
+    },
+    {
+      "path": "assets/img_0004.png",
+      "role": "asset",
+      "media_type": "image/png",
+      "size_bytes": 233824,
+      "sha256": "70f830eba6db175bcdbde3a1283f4d90c4f893d26b31feba29c5b58201823ff1"
+    },
+    {
+      "path": "assets/img_0005.png",
+      "role": "asset",
+      "media_type": "image/png",
+      "size_bytes": 741,
+      "sha256": "662f8f5de67622cf5c875f208244f76732196bb670816b75bf5c049d36eb1ea8"
+    },
+    {
+      "path": "assets/img_0006.png",
+      "role": "asset",
+      "media_type": "image/png",
+      "size_bytes": 657,
+      "sha256": "2d4d4a2dcc94fd22acc223dca0dcf6e69b20e1417ead377db3ec5e6358557aa6"
+    },
+    {
+      "path": "assets/img_0007.png",
+      "role": "asset",
+      "media_type": "image/png",
+      "size_bytes": 836,
+      "sha256": "9b2e99b98c3e69cbb1b357eb1cb5f3216838c22d15975909f9a2cc3e01479439"
+    },
+    {
+      "path": "assets/img_0008.png",
+      "role": "asset",
+      "media_type": "image/png",
+      "size_bytes": 823,
+      "sha256": "2d92cb9ab599bea8dbb307a5608fbaf6208ad73d4285f2b79913c8d28e8fc501"
+    },
+    {
+      "path": "assets/img_0009.png",
+      "role": "asset",
+      "media_type": "image/png",
+      "size_bytes": 837,
+      "sha256": "eaedec31cc2d322400e69c176b0e6e01549da44added0a708a8a7e476cf77d09"
+    },
+    {
+      "path": "assets/img_0010.png",
+      "role": "asset",
+      "media_type": "image/png",
+      "size_bytes": 845,
+      "sha256": "987cd1f4c28113c1c9d3627a652437c2d629b4b1cef874ee854104be441c38f8"
+    },
+    {
+      "path": "document.json",
+      "role": "output",
+      "media_type": "application/json",
+      "size_bytes": 340259,
+      "sha256": "a4cfb7c777a3e29310aa7504fbb8681850c03a467c0281ed87d774de32f90aac"
+    },
+    {
+      "path": "original/10th_math_class_sem1_emch3.docx",
+      "role": "original",
+      "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 821224,
+      "sha256": "b218401f1f0dd10a886c78d698fa75f38108e8d23df5f6a9000244ad7285040f"
+    }
+  ]
+}

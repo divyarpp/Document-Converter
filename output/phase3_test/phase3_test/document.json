@@ -1,0 +1,498 @@
+{
+  "id": "doc_f75ed79f1222a68c",
+  "language": "en",
+  "provenance": {
+    "schema_version": "1.0",
+    "converter": "DocConv 0.3.1",
+    "converted_at": "2026-10-12T14:42:43+00:00",
+    "source_filename": "phase3_test.docx",
+    "source_format": "docx",
+    "source_bytes": 38946,
+    "source_sha256": "f75ed79f1222a68c47e60ee874263674c278b715f44f7cac437f888a8d5f5ceb",
+    "extractors": {
+      "python-docx": "1.2.0"
+    }
+  },
+  "source_metadata": {
+    "title": "DocConv test document",
+    "author": "Test Author",
+    "subject": "Phase 3B test",
+    "keywords": null,
+    "created": "2013-12-23T23:15:00+00:00",
+    "modified": "2013-12-23T23:15:00+00:00",
+    "page_count": null
+  },
+  "user_metadata": {
+    "title": null,
+    "subject": null,
+    "topic": null,
+    "class_level": null,
+    "board": null,
+    "edition": null,
+    "notes": null
+  },
+  "detected_fields": [],
+  "blocks": [
+    {
+      "id": "b0001",
+      "type": "paragraph",
+      "source": {
+        "origin": "docx",
+        "page": null,
+        "bbox": null,
+        "line_start": null,
+        "line_end": null,
+        "confidence": null
+      },
+      "text": "City Clinic - Confidential",
+      "runs": [],
+      "style": "page-header",
+      "references": []
+    },
+    {
+      "id": "b0002",
+      "type": "heading",
+      "source": {
+        "origin": "docx",
+        "page": null,
+        "bbox": null,
+        "line_start": null,
+        "line_end": null,
+        "confidence": null
+      },
+      "level": 1,
+      "text": "Discharge Summary"
+    },
+    {
+      "id": "b0003",
+      "type": "paragraph",
+      "source": {
+        "origin": "docx",
+        "page": null,
+        "bbox": null,
+        "line_start": null,
+        "line_end": null,
+        "confidence": null
+      },
+      "text": "Patient Name: R. Kumar",
+      "runs": [
+        {
+          "text": "Patient Name: R. Kumar",
+          "bold": false,
+          "italic": false,
+          "code": false,
+          "link": null
+        }
+      ],
+      "style": null,
+      "references": []
+    },
+    {
+      "id": "b0004",
+      "type": "paragraph",
+      "source": {
+        "origin": "docx",
+        "page": null,
+        "bbox": null,
+        "line_start": null,
+        "line_end": null,
+        "confidence": null
+      },
+      "text": "Bold words and italic words.",
+      "runs": [
+        {
+          "text": "Bold words",
+          "bold": true,
+          "italic": false,
+          "code": false,
+          "link": null
+        },
+        {
+          "text": " and ",
+          "bold": false,
+          "italic": false,
+          "code": false,
+          "link": null
+        },
+        {
+          "text": "italic words",
+          "bold": false,
+          "italic": true,
+          "code": false,
+          "link": null
+        },
+        {
+          "text": ".",
+          "bold": false,
+          "italic": false,
+          "code": false,
+          "link": null
+        }
+      ],
+      "style": null,
+      "references": []
+    },
+    {
+      "id": "b0005",
+      "type": "paragraph",
+      "source": {
+        "origin": "docx",
+        "page": null,
+        "bbox": null,
+        "line_start": null,
+        "line_end": null,
+        "confidence": null
+      },
+      "text": "Hb & PCV < normal > expected.",
+      "runs": [
+        {
+          "text": "Hb & PCV < normal > expected.",
+          "bold": false,
+          "italic": false,
+          "code": false,
+          "link": null
+        }
+      ],
+      "style": null,
+      "references": []
+    },
+    {
+      "id": "b0006",
+      "type": "heading",
+      "source": {
+        "origin": "docx",
+        "page": null,
+        "bbox": null,
+        "line_start": null,
+        "line_end": null,
+        "confidence": null
+      },
+      "level": 2,
+      "text": "Medications"
+    },
+    {
+      "id": "b0007",
+      "type": "list",
+      "source": {
+        "origin": "docx",
+        "page": null,
+        "bbox": null,
+        "line_start": null,
+        "line_end": null,
+        "confidence": null
+      },
+      "ordered": true,
+      "start": null,
+      "items": [
+        {
+          "text": "Metformin 500 mg twice daily",
+          "level": 0,
+          "runs": [
+            {
+              "text": "Metformin 500 mg twice daily",
+              "bold": false,
+              "italic": false,
+              "code": false,
+              "link": null
+            }
+          ],
+          "marker": "1."
+        },
+        {
+          "text": "Amlodipine 5 mg once daily",
+          "level": 0,
+          "runs": [
+            {
+              "text": "Amlodipine 5 mg once daily",
+              "bold": false,
+              "italic": false,
+              "code": false,
+              "link": null
+            }
+          ],
+          "marker": "2."
+        },
+        {
+          "text": "Review after 2 weeks",
+          "level": 0,
+          "runs": [
+            {
+              "text": "Review after 2 weeks",
+              "bold": false,
+              "italic": false,
+              "code": false,
+              "link": null
+            }
+          ],
+          "marker": "•"
+        }
+      ]
+    },
+    {
+      "id": "b0008",
+      "type": "heading",
+      "source": {
+        "origin": "docx",
+        "page": null,
+        "bbox": null,
+        "line_start": null,
+        "line_end": null,
+        "confidence": null
+      },
+      "level": 2,
+      "text": "Lab results"
+    },
+    {
+      "id": "b0009",
+      "type": "table",
+      "source": {
+        "origin": "docx",
+        "page": null,
+        "bbox": null,
+        "line_start": null,
+        "line_end": null,
+        "confidence": null
+      },
+      "n_rows": 4,
+      "n_cols": 3,
+      "header_rows": 1,
+      "cells": [
+        {
+          "row": 0,
+          "col": 0,
+          "text": "Test",
+          "row_span": 1,
+          "col_span": 1,
+          "header": true
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "text": "Result",
+          "row_span": 1,
+          "col_span": 1,
+          "header": true
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "text": "Unit",
+          "row_span": 1,
+          "col_span": 1,
+          "header": true
+        },
+        {
+          "row": 1,
+          "col": 0,
+          "text": "FBS",
+          "row_span": 1,
+          "col_span": 1,
+          "header": false
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "text": "142",
+          "row_span": 1,
+          "col_span": 1,
+          "header": false
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "text": "mg/dL",
+          "row_span": 2,
+          "col_span": 1,
+          "header": false
+        },
+        {
+          "row": 2,
+          "col": 0,
+          "text": "PPBS",
+          "row_span": 1,
+          "col_span": 1,
+          "header": false
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "text": "198",
+          "row_span": 1,
+          "col_span": 1,
+          "header": false
+        },
+        {
+          "row": 3,
+          "col": 0,
+          "text": "Lipid profile pending",
+          "row_span": 1,
+          "col_span": 3,
+          "header": false
+        }
+      ],
+      "caption_id": null,
+      "visual_only": false,
+      "asset_id": null
+    },
+    {
+      "id": "b0010",
+      "type": "paragraph",
+      "source": {
+        "origin": "docx",
+        "page": null,
+        "bbox": null,
+        "line_start": null,
+        "line_end": null,
+        "confidence": null
+      },
+      "text": "Body mass index:",
+      "runs": [
+        {
+          "text": "Body mass index: ",
+          "bold": false,
+          "italic": false,
+          "code": false,
+          "link": null
+        }
+      ],
+      "style": null,
+      "references": []
+    },
+    {
+      "id": "b0011",
+      "type": "equation",
+      "source": {
+        "origin": "docx",
+        "page": null,
+        "bbox": null,
+        "line_start": null,
+        "line_end": null,
+        "confidence": null
+      },
+      "text": "BMI=weightheight2",
+      "latex": null,
+      "asset_id": null
+    },
+    {
+      "id": "b0012",
+      "type": "paragraph",
+      "source": {
+        "origin": "docx",
+        "page": null,
+        "bbox": null,
+        "line_start": null,
+        "line_end": null,
+        "confidence": null
+      },
+      "text": "Dose changed to 5 mg",
+      "runs": [
+        {
+          "text": "Dose changed to 5 mg",
+          "bold": false,
+          "italic": false,
+          "code": false,
+          "link": null
+        }
+      ],
+      "style": null,
+      "references": []
+    },
+    {
+      "id": "b0013",
+      "type": "paragraph",
+      "source": {
+        "origin": "docx",
+        "page": null,
+        "bbox": null,
+        "line_start": null,
+        "line_end": null,
+        "confidence": null
+      },
+      "text": "Look at Figure 1 for the chart.",
+      "runs": [
+        {
+          "text": "Look at Figure 1 for the chart.",
+          "bold": false,
+          "italic": false,
+          "code": false,
+          "link": null
+        }
+      ],
+      "style": null,
+      "references": []
+    },
+    {
+      "id": "b0014",
+      "type": "image",
+      "source": {
+        "origin": "docx",
+        "page": null,
+        "bbox": null,
+        "line_start": null,
+        "line_end": null,
+        "confidence": null
+      },
+      "asset_id": "img_0001",
+      "alt_text": null,
+      "caption_id": null,
+      "label": null,
+      "original_ref": null
+    },
+    {
+      "id": "b0015",
+      "type": "caption",
+      "source": {
+        "origin": "docx",
+        "page": null,
+        "bbox": null,
+        "line_start": null,
+        "line_end": null,
+        "confidence": null
+      },
+      "text": "Figure 1: Sample chart",
+      "caption_of": null,
+      "label": "Figure 1"
+    },
+    {
+      "id": "b0016",
+      "type": "paragraph",
+      "source": {
+        "origin": "docx",
+        "page": null,
+        "bbox": null,
+        "line_start": null,
+        "line_end": null,
+        "confidence": null
+      },
+      "text": "Printed for DocConv testing",
+      "runs": [],
+      "style": "page-footer",
+      "references": []
+    }
+  ],
+  "assets": [
+    {
+      "id": "img_0001",
+      "path": "assets/img_0001.png",
+      "media_type": "image/png",
+      "width_px": 300,
+      "height_px": 150,
+      "size_bytes": 502,
+      "sha256": "6711416d94c71d17847f268e51dfff325b110184fe340e596a7e92c23171c780"
+    }
+  ],
+  "issues": [
+    {
+      "code": "docx-tracked-changes",
+      "message": "This document contains tracked changes. It was converted as if all changes were accepted. Check the result.",
+      "block_id": null,
+      "page": null
+    },
+    {
+      "code": "docx-equation-text",
+      "message": "1 equation(s) were kept only as plain characters. Layout such as fractions and powers is lost; check them against the original.",
+      "block_id": null,
+      "page": null
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>phase7_tricky</title>
+<meta name="generator" content="DocConv 0.7.0">
+<style>
+body { font-family: "Segoe UI", Calibri, Arial, sans-serif; line-height: 1.5;
+       max-width: 52em; margin: 2em auto; padding: 0 1em; color: #1a1a1a;
+       background: #ffffff; }
+h1, h2, h3, h4, h5, h6 { line-height: 1.25; margin: 1.2em 0 0.4em; }
+table { border-collapse: collapse; margin: 0.8em 0; }
+th, td { border: 1px solid #888; padding: 0.25em 0.5em; vertical-align: top;
+         text-align: left; }
+th { background: #f0f0f0; }
+img { max-width: 100%; height: auto; }
+figure { margin: 0.8em 0; }
+pre { background: #f6f6f6; padding: 0.6em; overflow-x: auto; white-space: pre-wrap; }
+blockquote { border-left: 3px solid #ccc; margin: 0.8em 0; padding-left: 1em; }
+ul.list { list-style: none; padding-left: 0; }
+ul.list li { padding-left: 1.6em; text-indent: -1.6em; }
+.marker { display: inline-block; min-width: 1.6em; text-indent: 0; }
+.caption { font-size: 0.9em; font-weight: bold; color: #333; }
+.docconv-note { font-size: 0.8em; font-style: italic; color: #6b6b6b; }
+.page-furniture { color: #666; font-size: 0.9em; }
+hr.page-break { border: none; border-top: 1px dashed #bbb; margin: 2em 0; }
+@media print { hr.page-break { page-break-after: always; border: none; } }
+</style>
+</head>
+<body>
+<h1 id="b0001">Safety &amp; formatting test</h1>
+<p id="b0002">This file is made up. It checks that DocConv shows text <strong>exactly</strong> as written and never runs code.</p>
+<pre id="b0003"><code>&lt;script&gt;alert("This must never run")&lt;/script&gt;</code></pre>
+<p class="docconv-note">DocConv: HTML code from the original, shown as text.</p>
+<p id="b0004">A link that is safe: <a href="https://www.ima-india.org">Indian Medical Association</a>. A link that is not: [click me](javascript:alert(1)). Inline tag: &lt;b onclick="alert(2)"&gt;bold?&lt;/b&gt; and an ampersand &amp; entity.</p>
+<p id="b0005">Dose: <strong>Tab. Paracetamol (500 mg)</strong> twice daily; <em>note:</em> take after food. Use <code>code with * stars</code> and a pipe | character.</p>
+<h2 id="b0006">A numbered list with a nested bullet</h2>
+<ul class="list" id="b0007">
+<li><span class="marker">1.</span>First</li>
+<li><span class="marker">2.</span>Second</li>
+<li style="margin-left: 1.6em"><span class="marker">-</span>Nested bullet with a second line</li>
+</ul>
+<table id="b0008">
+<thead>
+<tr><th>Test</th><th>Result</th><th>Note</th></tr>
+</thead>
+<tbody>
+<tr><td>Hb</td><td>11.2</td><td>a | b</td></tr>
+<tr><td>FBS</td><td>142</td><td>high</td></tr>
+</tbody>
+</table>
+<blockquote id="b0009"><p>A quoted line with <strong>bold</strong>.</p></blockquote>
+<pre id="b0010"><code>print("&lt;not html&gt;")</code></pre>
+<h1 id="b0011">A heading ending with C#</h1>
+</body>
+</html>

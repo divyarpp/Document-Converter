@@ -1,0 +1,32 @@
+{
+  "package_format": "docconv-package",
+  "package_version": "1.0",
+  "document_id": "doc_f75ed79f1222a68c",
+  "created_at": "2026-10-12T14:42:43+00:00",
+  "created_by": "DocConv 0.3.1",
+  "main_file": "document.json",
+  "issue_count": 2,
+  "files": [
+    {
+      "path": "assets/img_0001.png",
+      "role": "asset",
+      "media_type": "image/png",
+      "size_bytes": 502,
+      "sha256": "6711416d94c71d17847f268e51dfff325b110184fe340e596a7e92c23171c780"
+    },
+    {
+      "path": "document.json",
+      "role": "output",
+      "media_type": "application/json",
+      "size_bytes": 10975,
+      "sha256": "04080346e01f32bbbfa6dff3b816f0fd1e1ca7c956e48e45d8b82fd330b180c2"
+    },
+    {
+      "path": "original/phase3_test.docx",
+      "role": "original",
+      "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 38946,
+      "sha256": "f75ed79f1222a68c47e60ee874263674c278b715f44f7cac437f888a8d5f5ceb"
+    }
+  ]
+}

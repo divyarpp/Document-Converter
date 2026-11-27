@@ -1,0 +1,59 @@
+City Clinic - Confidential
+
+Discharge Summary
+
+Patient Name: R. Kumar
+Patient ID: 102345
+Date of Visit: 03/09/2026
+
+WBC 4.5 × 10³/µL. Consultation fee: ` 500. See Figure 1 and Figure 5.
+
+Lab results
+
+Test                  | Result | Unit
+----------------------+--------+------
+FBS                   | 142    | mg/dL
+PPBS                  | 198    |
+Lipid profile pending |        |
+
+[Picture: Figure 1]
+
+Figure 1: Sample chest picture
+
+Advice
+
+· Tab. Metformin 500 mg twice daily
+· Tab. Amlodipine 5 mg once daily
+· Review after 2 weeks
+
+Notes in two columns
+
+Part 1. The left column starts here and carries on for several lines, so the page clearly has two columns of text side by side.
+
+Part 2. The left column continues here, below its first paragraph, before the reader moves across to the right column.
+
+Part 3. The right column is read only after the whole left column. It also runs for several lines at the same height.
+
+Part 4. The right column ends here, which is the last paragraph of running text on this page before the chart.
+
+[Picture: Figure 2]
+[DocConv: A drawing on the page (such as a chart or diagram), kept as a picture.]
+
+Figure 2: Admissions per month
+
+Dose ratio: 3 2
+
+[Picture]
+[DocConv: Scan of page 3. Its text was read by OCR.]
+
+SCANNED REPORT
+
+Haemoglobin: 11.2 g/dL
+Platelets: 2.1 lakh
+
+[Picture]
+[DocConv: Scan of page 4. Its text was read by OCR.]
+
+OLD SCAN WITH HIDDEN TEXT
+
+Blood sugar 142 mg/dL
