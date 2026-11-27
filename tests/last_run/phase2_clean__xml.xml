@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document schema_version="1.1" id="doc_9ef4c5b249e5ce5e">
+  <language>en</language>
+  <provenance>
+    <schema_version>1.1</schema_version>
+    <converter>DocConv 0.9.2</converter>
+    <converted_at>2026-10-14T19:32:48+00:00</converted_at>
+    <source_filename>phase2_clean.txt</source_filename>
+    <source_format>txt</source_format>
+    <source_bytes>47</source_bytes>
+    <source_sha256>9ef4c5b249e5ce5eb95a232c863ae4558506caa52e4b364ab73d1898348ee818</source_sha256>
+    <extractors />
+  </provenance>
+  <source_metadata />
+  <user_metadata />
+  <detected_fields />
+  <blocks>
+    <block id="b0001" type="paragraph">
+      <source>
+        <origin>plain-text</origin>
+        <line_start>1</line_start>
+        <line_end>1</line_end>
+      </source>
+      <text>Hello world.</text>
+      <runs />
+      <references />
+    </block>
+    <block id="b0002" type="paragraph">
+      <source>
+        <origin>plain-text</origin>
+        <line_start>3</line_start>
+        <line_end>3</line_end>
+      </source>
+      <text>This is the second paragraph.</text>
+      <runs />
+      <references />
+    </block>
+  </blocks>
+  <assets />
+  <issues />
+</document>

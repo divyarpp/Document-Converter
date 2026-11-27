@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document schema_version="1.1" id="doc_28d5032bd1a927a4">
+  <language>en</language>
+  <provenance>
+    <schema_version>1.1</schema_version>
+    <converter>DocConv 0.9.2</converter>
+    <converted_at>2026-10-14T19:32:49+00:00</converted_at>
+    <source_filename>phase7_tricky.md</source_filename>
+    <source_format>md</source_format>
+    <source_bytes>801</source_bytes>
+    <source_sha256>28d5032bd1a927a45fd4816dd28cf96bb99c01c09dc33bcda2b481ef81829cf2</source_sha256>
+    <extractors>
+      <extractor name="markdown-it-py">4.2.0</extractor>
+    </extractors>
+  </provenance>
+  <source_metadata />
+  <user_metadata />
+  <detected_fields>
+    <field>
+      <label>Dose</label>
+      <value>Tab. Paracetamol (500 mg) twice daily; note: take after food. Use code with * stars and a pipe | character.</value>
+      <block_id>b0005</block_id>
+      <source>
+        <origin>markdown</origin>
+        <line_start>12</line_start>
+        <line_end>13</line_end>
+      </source>
+    </field>
+  </detected_fields>
+  <blocks>
+    <block id="b0001" type="heading">
+      <source>
+        <origin>markdown</origin>
+        <line_start>1</line_start>
+        <line_end>1</line_end>
+      </source>
+      <level>1</level>
+      <text>Safety &amp; formatting test</text>
+    </block>
+    <block id="b0002" type="paragraph">
+      <source>
+        <origin>markdown</origin>
+        <line_start>3</line_start>
+        <line_end>4</line_end>
+      </source>
+      <text>This file is made up. It checks that DocConv shows text exactly as written and never runs code.</text>
+      <runs>
+        <run>
+          <text>This file is made up. It checks that DocConv shows text </text>
+          <bold>false</bold>
+          <italic>false</italic>
+          <code>false</code>
+          <superscript>false</superscript>
+          <subscript>false</subscript>
+        </run>
+        <run>
+          <text>exactly</text>
+          <bold>true</bold>
+          <italic>false</italic>
+          <code>false</code>
+          <superscript>false</superscript>
+          <subscript>false</subscript>
+        </run>
+        <run>
+          <text> as written and never runs code.</text>
+          <bold>false</bold>
+          <italic>false</italic>
+          <code>false</code>
+          <superscript>false</superscript>
+          <subscript>false</subscript>
+        </run>
+      </runs>
+      <references />
+    </block>
+    <block id="b0003" type="paragraph">
+      <source>
+        <origin>markdown</origin>
+        <line_start>6</line_start>
+        <line_end>6</line_end>
+      </source>
+      <text>&lt;script&gt;alert("This must never run")&lt;/script&gt;</text>
+      <runs />
+      <style>raw-html</style>
+      <references />
+    </block>
+    <block id="b0004" type="paragraph">
+      <source>
+        <origin>markdown</origin>
+        <line_start>8</line_start>
+        <line_end>10</line_end>
+      </source>
+      <text>A link that is safe: Indian Medical Association. A link that is not: [click me](javascript:alert(1)). Inline tag: &lt;b onclick="alert(2)"&gt;bold?&lt;/b&gt; and an ampersand &amp; entity.</text>
+      <runs>
+        <run>
+          <text>A link that is safe: </text>
+          <bold>false</bold>
+          <italic>false</italic>
+          <code>false</code>
+          <superscript>false</superscript>
+          <subscript>false</subscript>
+        </run>
+        <run>
+          <text>Indian Medical Association</text>
+          <bold>false</bold>
+          <italic>false</italic>
+          <code>false</code>
+          <link>https://www.ima-india.org</link>
+          <superscript>false</superscript>
+          <subscript>false</subscript>
+        </run>
+        <run>
+          <text>. A link that is not: [click me](javascript:alert(1)). Inline tag: &lt;b onclick="alert(2)"&gt;bold?&lt;/b&gt; and an ampersand &amp; entity.</text>
+          <bold>false</bold>
+          <italic>false</italic>
+          <code>false</code>
+          <superscript>false</superscript>
+          <subscript>false</subscript>
+        </run>
+      </runs>
+      <references />
+    </block>
+    <block id="b0005" type="paragraph">
+      <source>
+        <origin>markdown</origin>
+        <line_start>12</line_start>
+        <line_end>13</line_end>
+      </source>
+      <text>Dose: Tab. Paracetamol (500 mg) twice daily; note: take after food. Use code with * stars and a pipe | character.</text>
+      <runs>
+        <run>
+          <text>Dose: </text>
+          <bold>false</bold>
+          <italic>false</italic>
+          <code>false</code>
+          <superscript>false</superscript>
+          <subscript>false</subscript>
+        </run>
+        <run>
+          <text>Tab. Paracetamol (500 mg)</text>
+          <bold>true</bold>
+          <italic>false</italic>
+          <code>false</code>
+          <superscript>false</superscript>
+          <subscript>false</subscript>
+        </run>
+        <run>
+          <text> twice daily; </text>
+          <bold>false</bold>
+          <italic>false</italic>
+          <code>false</code>
+          <superscript>false</superscript>
+          <subscript>false</subscript>
+        </run>
+        <run>
+          <text>note:</text>
+          <bold>false</bold>
+          <italic>true</italic>
+          <code>false</code>
+          <superscript>false</superscript>
+          <subscript>false</subscript>
+        </run>
+        <run>
+          <text> take after food. Use </text>
+          <bold>false</bold>
+          <italic>false</italic>
+          <code>false</code>
+          <superscript>false</superscript>
+          <subscript>false</subscript>
+        </run>
+        <run>
+          <text>code with * stars</text>
+          <bold>false</bold>
+          <italic>false</italic>
+          <code>true</code>
+          <superscript>false</superscript>
+          <subscript>false</subscript>
+        </run>
+        <run>
+          <text> and a pipe | character.</text>
+          <bold>false</bold>
+          <italic>false</italic>
+          <code>false</code>
+          <superscript>false</superscript>
+          <subscript>false</subscript>
+        </run>
+      </runs>
+      <references />
+    </block>
+    <block id="b0006" type="heading">
+      <source>
+        <origin>markdown</origin>
+        <line_start>15</line_start>
+        <line_end>15</line_end>
+      </source>
+      <level>2</level>
+      <text>A numbered list with a nested bullet</text>
+    </block>
+    <block id="b0007" type="list">
+      <source>
+        <origin>markdown</origin>
+        <line_start>17</line_start>
+        <line_end>21</line_end>
+      </source>
+      <ordered>true</ordered>
+      <start>1</start>
+      <items>
+        <item>
+          <text>First</text>
+          <level>0</level>
+          <runs>
+            <run>
+              <text>First</text>
+              <bold>false</bold>
+              <italic>false</italic>
+              <code>false</code>
+              <superscript>false</superscript>
+              <subscript>false</subscript>
+            </run>
+          </runs>
+          <marker>1.</marker>
+        </item>
+        <item>
+          <text>Second</text>
+          <level>0</level>
+          <runs>
+            <run>
+              <text>Second</text>
+              <bold>false</bold>
+              <italic>false</italic>
+              <code>false</code>
+              <superscript>false</superscript>
+              <subscript>false</subscript>
+            </run>
+          </runs>
+          <marker>2.</marker>
+        </item>
+        <item>
+          <text>Nested bullet with a second line</text>
+          <level>1</level>
+          <runs>
+            <run>
+              <text>Nested bullet with a second line</text>
+              <bold>false</bold>
+              <italic>false</italic>
+              <code>false</code>
+              <superscript>false</superscript>
+              <subscript>false</subscript>
+            </run>
+          </runs>
+          <marker>-</marker>
+        </item>
+      </items>
+    </block>
+    <block id="b0008" type="table">
+      <source>
+        <origin>markdown</origin>
+        <line_start>22</line_start>
+        <line_end>25</line_end>
+      </source>
+      <n_rows>3</n_rows>
+      <n_cols>3</n_cols>
+      <header_rows>1</header_rows>
+      <cells>
+        <cell>
+          <row>0</row>
+          <col>0</col>
+          <text>Test</text>
+          <row_span>1</row_span>
+          <col_span>1</col_span>
+          <header>true</header>
+        </cell>
+        <cell>
+          <row>0</row>
+          <col>1</col>
+          <text>Result</text>
+          <row_span>1</row_span>
+          <col_span>1</col_span>
+          <header>true</header>
+        </cell>
+        <cell>
+          <row>0</row>
+          <col>2</col>
+          <text>Note</text>
+          <row_span>1</row_span>
+          <col_span>1</col_span>
+          <header>true</header>
+        </cell>
+        <cell>
+          <row>1</row>
+          <col>0</col>
+          <text>Hb</text>
+          <row_span>1</row_span>
+          <col_span>1</col_span>
+          <header>false</header>
+        </cell>
+        <cell>
+          <row>1</row>
+          <col>1</col>
+          <text>11.2</text>
+          <row_span>1</row_span>
+          <col_span>1</col_span>
+          <header>false</header>
+        </cell>
+        <cell>
+          <row>1</row>
+          <col>2</col>
+          <text>a | b</text>
+          <row_span>1</row_span>
+          <col_span>1</col_span>
+          <header>false</header>
+        </cell>
+        <cell>
+          <row>2</row>
+          <col>0</col>
+          <text>FBS</text>
+          <row_span>1</row_span>
+          <col_span>1</col_span>
+          <header>false</header>
+        </cell>
+        <cell>
+          <row>2</row>
+          <col>1</col>
+          <text>142</text>
+          <row_span>1</row_span>
+          <col_span>1</col_span>
+          <header>false</header>
+        </cell>
+        <cell>
+          <row>2</row>
+          <col>2</col>
+          <text>high</text>
+          <row_span>1</row_span>
+          <col_span>1</col_span>
+          <header>false</header>
+        </cell>
+      </cells>
+      <visual_only>false</visual_only>
+    </block>
+    <block id="b0009" type="quote">
+      <source>
+        <origin>markdown</origin>
+        <line_start>27</line_start>
+        <line_end>27</line_end>
+      </source>
+      <text>A quoted line with bold.</text>
+      <runs>
+        <run>
+          <text>A quoted line with </text>
+          <bold>false</bold>
+          <italic>false</italic>
+          <code>false</code>
+          <superscript>false</superscript>
+          <subscript>false</subscript>
+        </run>
+        <run>
+          <text>bold</text>
+          <bold>true</bold>
+          <italic>false</italic>
+          <code>false</code>
+          <superscript>false</superscript>
+          <subscript>false</subscript>
+        </run>
+        <run>
+          <text>.</text>
+          <bold>false</bold>
+          <italic>false</italic>
+          <code>false</code>
+          <superscript>false</superscript>
+          <subscript>false</subscript>
+        </run>
+      </runs>
+    </block>
+    <block id="b0010" type="code">
+      <source>
+        <origin>markdown</origin>
+        <line_start>29</line_start>
+        <line_end>31</line_end>
+      </source>
+      <text>print("&lt;not html&gt;")</text>
+      <language>python</language>
+    </block>
+    <block id="b0011" type="heading">
+      <source>
+        <origin>markdown</origin>
+        <line_start>33</line_start>
+        <line_end>33</line_end>
+      </source>
+      <level>1</level>
+      <text>A heading ending with C#</text>
+    </block>
+  </blocks>
+  <assets />
+  <issues>
+    <issue>
+      <code>markdown-raw-html</code>
+      <message>Lines 6-6: raw HTML was kept as plain text, not interpreted.</message>
+      <block_id>b0003</block_id>
+    </issue>
+    <issue>
+      <code>markdown-raw-html</code>
+      <message>2 HTML tag(s) inside the text were kept as plain text, not interpreted.</message>
+    </issue>
+  </issues>
+</document>

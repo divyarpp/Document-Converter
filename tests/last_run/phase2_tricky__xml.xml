@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document schema_version="1.1" id="doc_6fe89fe29d2ee0a7">
+  <language>en</language>
+  <provenance>
+    <schema_version>1.1</schema_version>
+    <converter>DocConv 0.9.2</converter>
+    <converted_at>2026-10-14T19:32:48+00:00</converted_at>
+    <source_filename>phase2_tricky.txt</source_filename>
+    <source_format>txt</source_format>
+    <source_bytes>250</source_bytes>
+    <source_sha256>6fe89fe29d2ee0a772271d2966e31b955011da68924c4c06caf5a567387490cd</source_sha256>
+    <extractors />
+  </provenance>
+  <source_metadata />
+  <user_metadata />
+  <detected_fields>
+    <field>
+      <label>Patient Name</label>
+      <value>R. Kumar</value>
+      <block_id>b0001</block_id>
+      <source>
+        <origin>plain-text</origin>
+        <line_start>1</line_start>
+        <line_end>2</line_end>
+      </source>
+    </field>
+    <field>
+      <label>Date of Visit</label>
+      <value>03/09/2026</value>
+      <block_id>b0001</block_id>
+      <source>
+        <origin>plain-text</origin>
+        <line_start>1</line_start>
+        <line_end>2</line_end>
+      </source>
+    </field>
+  </detected_fields>
+  <blocks>
+    <block id="b0001" type="paragraph">
+      <source>
+        <origin>plain-text</origin>
+        <line_start>1</line_start>
+        <line_end>2</line_end>
+      </source>
+      <text>Patient Name: R. Kumar
+Date of Visit: 03/09/2026</text>
+      <runs />
+      <references />
+    </block>
+    <block id="b0002" type="paragraph">
+      <source>
+        <origin>plain-text</origin>
+        <line_start>4</line_start>
+        <line_end>9</line_end>
+      </source>
+      <text># This line starts with a hash
+- This line starts with a dash
+1. This line starts with a number
+Hb &amp; PCV &lt; normal &gt; expected
+Use *stars* and _underscores_ literally.
+    This line is indented.</text>
+      <runs />
+      <references />
+    </block>
+  </blocks>
+  <assets />
+  <issues />
+</document>

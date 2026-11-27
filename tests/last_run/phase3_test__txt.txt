@@ -1,0 +1,52 @@
+City Clinic - Confidential
+
+Discharge Summary
+
+Patient Name: R. Kumar
+
+Bold words and italic words.
+
+Hb & PCV < normal > expected.
+
+Medications
+
+1. Metformin 500 mg twice daily
+2. Amlodipine 5 mg once daily
+• Review after 2 weeks
+
+Lab results
+
+Test                  | Result | Unit
+----------------------+--------+------
+FBS                   | 142    | mg/dL
+PPBS                  | 198    |
+Lipid profile pending |        |
+
+WBC 4.5 × 10³/µL; HbA₁c 6.1%
+
+Ratio a₁ and power x²
+
+Symbol font: a ≠ b and c ≥ d; tick �
+
+Consultation fee: ` 500
+
+Drawn box:
+
+[DocConv: 1 shape(s) drawn with Word's drawing tools were here, such as boxes, arrows or diagrams. DocConv could not convert them; see the original.]
+
+Fraction bar:
+
+Body mass index:
+
+BMI=weightheight2
+[DocConv: an equation, kept only as plain characters; check it against the original.]
+
+Dose changed to 5 mg
+
+Look at Figure 1 for the chart.
+
+[Picture: Figure 1]
+
+Figure 1: Sample chart
+
+Printed for DocConv testing
